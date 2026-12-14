@@ -1,0 +1,11 @@
+{% extends 'bootstrap/base.html' %}
+{% load cache_bust %}
+
+{% block inhalt %}
+
+    <div class="haupttext">
+        <h2>{{ frage }} </h2>
+        {{ antwort }}
+    </div>
+
+{% endblock %}

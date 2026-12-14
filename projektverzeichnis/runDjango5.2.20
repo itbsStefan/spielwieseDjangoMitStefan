@@ -1,0 +1,36 @@
+
+source envP311D42/bin/activate
+
+python manage.py makemigrations --dry-run
+python manage.py showmigrations  --list --plan
+
+make
+python manage.py migrate --plan
+
+django-admin migrate [app_label] [migration_name]
+
+export DJANGO_SETTINGS_MODULE=Anwendungsverzeichnis.settings
+
+export DJANGO_COLORS="light;error=yellow/blue,blink;notice=magenta"
+
+django-admin shell -v 2                 --verbosity --no-imports
+
+django-admin shell <<EOF
+import django
+print(django.__version__)
+EOF
+
+Lets you pass a command as a string to execute it as Django, like so:
+django-admin shell --command="import django; print(django.__version__)"
+
+
+django-admin startapp name [directory]
+
+django-admin testserver mydata.json
+
+
+
+djangotutorial = startproject ~/development/python/projektverzeichnis
+mysite wsgi.py = Anwendungsverzeichnis urls.py settings.py views.py
+
+python manage.py startapp polls = quizfragen

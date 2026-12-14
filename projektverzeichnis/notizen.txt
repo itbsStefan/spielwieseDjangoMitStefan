@@ -1,0 +1,24 @@
+mit python3.15.3 nach Anleitung Thorsten Dieter Kühnel
+Commodore@thinkpad ~/development/python/fromTemplateDjango42
+
+mit Ppython 3.11 Django 4.2 auch vom Template mit kleinen Änderungen
+projektverzeichnis
+
+cpython3.15.3 Django 6.1 ohne uv
+restAPIdjangoCpython
+mit todos API JSON Abruf
+
+
+Video using uv dangorestframework einfaches Produktbeispielapp
+https://docs.djangoproject.com/en/6.1/intro/tutorial02/
+https://www.youtube.com/watch?v=S3nZQfZmOdQ  2026dangorestframework
+
+
+für neues Template vorgemerkt
+
+auf neue django Version 6.1 prüfen
+
+GET /static/hauptanwendung/favicon.ico HTTP/1.1" 304 0
+
+
+
