@@ -1,0 +1,91 @@
+
+export PYTHON_VERSION="3.15.3"
+uv python install "${PYTHON_VERSION}" --install-dir=/opt/python
+Installed Python 3.15.3 in 24.98s
+ + cpython-3.15.3-linux-x86_64-gnu (python3.15)
+
+/opt/python/"${PYTHON_VERSION}"/bin/python --version
+Python 3.15.3
+
+
+------------------------
+uv pip install djangorestframework
+Using Python 3.11.2 environment at: envDir
+Resolved 4 packages in 6.36s
+Prepared 4 packages in 15.20s
+Installed 4 packages in 505ms
+ + asgiref==3.13.0
+ + django==5.2.20
+ + djangorestframework==3.18.3
+ + sqlparse==0.6.1
+(envDir)
+
+------------------------
+mkdir xxx 
+cd xxx
+uv venv envDir
+source envDir/bin/activate
+uv pip install djangorestframework
+uv pip freeze > requirements.txt
+code .
+
+uv run 
+zeigt liste von verfügbaren scripts/commands
+
+uv run django-admin startproject cfgSiteDjango .  # . der aktuelle projektDjango Ordner
+# erstellt manage.py und core Settings Verzeichnis
+
+uv run manage.py runserver 1234
+# ist gleich wie 
+uv python manage.py runserver 1234
+
+
+
+
+
+
+
+------------------------
+
+uvx --from django django-admin startproject cfgSiteDjango meinprojektordnername .
+ohne vorher überhaupt eine Umgebung anzulegen
+
+uv run django-admin startproject cfgSiteDjango projektDjango
+cd meinprojekmyordnername
+
+git clone https://github.com/django/django.git
+python -m pip install -e django/
+
+uv add ../djangoLocal
+python -m pip install -e ../djangoLocal/
+
+uv sync --reinstall # erstellt neues .venv nach rm -rf .venv
+uv run python manage.py check
+
+uv run python manage.py createsuperuser
+uv run python manage.py runserver
+http://127.0.0.1:8000
+
+
+uv run python manage.py startapp polls
+edit polls/view.py
+edit cfgSiteDjango/settings.py INSTALLED_APPS 'polls', oder "polls.apps.PollsConfig",
+urlpatterns            
+edit polls/urls.py¶            path("", views.index, name="index"),
+edit cfgSiteDjango/urls.py     path("polls/", include("polls.urls")),
+
+
+
+
+
+
+
+
+edit polls/models.py
+python manage.py makemigrations polls
+
+uv run python manage.py makemigrations polls
+uv run python manage.py migrate
+
+uv run python manage.py shell
+>>> Question.objects.all()
