@@ -43,6 +43,12 @@ INSTALLED_APPS = [
     'simple_history',
     'captcha',    
     'benutzer.apps.BenutzerConfig',
+
+# local apps
+    'todos.apps.TodosConfig',
+
+# third party apps
+    'rest_framework',
 ]
 
 MIDDLEWARE = [

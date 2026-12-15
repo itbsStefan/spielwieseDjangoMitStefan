@@ -23,10 +23,40 @@ from django.urls import path, include
 #from .views import index, view2, current_datetime
 from .views import *
 
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+@api_view(["GET"])
+def todoapi(request):
+    return Response(data={
+        "altindex" : "http://127.0.0.1:8000/hauptanwendung/index.html",
+        "message " : "Hallo Welt!",
+        "django 6" : "REST API Framework",
+        "homepage" : "index",
+        "ToDo-URL" : "http://127.0.0.1:8000/todos/",
+        "todo-JSON": "/todos/?format=json",
+        "API"      : '''todo AnwendungsProgrammierInterface
+Dieses ist die REST API erstellt zum lernen der Grundlagen von Django's REST-Framework.
+
+ROUTES TO IMPLEMENT
+METHOD  ROUTE       FUNCTIONALITY
+GET     /todos/     Läd alle todos als Liste JSON
+POST    /todos/     erstellt ein neuen todo todo-Datensatz 
+GET     /todo/{id}  liest ein todo Datensatz mit der id
+PUT     /todo/{id}/ Aktuallisiert ein todo Datensatz
+PATCH   /todo/{id}/ Aktuallisiert Teil eines todo Datensatzes
+DELETE  /todo/{id}/ Löscht ein todo Eintrag
+''',
+    })
+
+
 urlpatterns = [
 
     # Hauptansicht
-    path('', index, name='index'),
+    #path('', index, name='index'),
+
+    path('', todoapi),
+    path('',include('todos.urls')),
+
     path('hauptanwendung/index.html', index, name='index'),
     path('hauptanwendung/view2.html',view2,name="view2"),
     path('v2',view2,name="view2"),
@@ -34,6 +64,7 @@ urlpatterns = [
 
     path('hallo', begruessung, name='hallo-seite'),
     path('zeit',current_datetime),
+
     
     # Admin Interface
     path('admin/', admin.site.urls),
