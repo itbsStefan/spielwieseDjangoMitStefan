@@ -32,7 +32,14 @@ icon: simple/markdown
 [Link with title](https://example.com "Hover title")
 ![Alt text](image.jpg)
 ![Image with title](image.jpg "Image title")
+[Hover me][example]
 ```
+[Link text](https://example.com)
+[Link with title](https://example.com "Hover title")
+![Alt text](image.jpg)
+![Image with title](image.jpg "Image title")
+[Hover me][example]
+
 
 ## Lists
 
@@ -109,3 +116,36 @@ to create a line break.
 
 Or use a blank line for a new paragraph.
 ```
+
+
+You can customize a diagra
+
+``` mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    pie1: "#4051b5"
+    pie2: "#00897b"
+    pie3: "#d81b60"
+  pie:
+    legendPosition: bottom
+---
+pie showData
+  "Reference" : 50
+  "Guides" : 35
+  "Examples" : 15
+```
+# Bilder
+
+Image with caption
+
+<figure markdown="span">
+
+![Image title](https://dummyimage.com/600x400/){ width="300" }
+
+<figcaption>Image caption</figcaption>
+
+</figure>
+
+![Image title](https://dummyimage.com/600x400/){ loading=lazy }
