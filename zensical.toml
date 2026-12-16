@@ -1,19 +1,19 @@
 [project]
 site_dir = "syncUVtest/static"
 docs_dir = "docs"
-site_url = "https://www.example.com/"
+site_url = "https://itbsstefan.github.io/spielwieseDjangoMitStefan"
 site_name = "Dokumentation"
-# site_description = "Your project description"
-# site_author = "Your name"
+site_description = "einfache MarkDown Notizen in UTF8 Text"
+site_author = "Stefan"
 
 # copyright = "Copyright &copy; 2026 Your name"
 
-# repo_url = "https://github.com/user/repo"
+repo_url = "https://github.com/itbsstefan/spielwieseDjangoMitStefan"
 # repo_name = "user/repo"
-# edit_uri = "edit/main/docs/"
+edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
+  { "der Anfang und Überblick" = "index.md" },
   { "Markdown in 5min" = "markdown.md" },
 ]
 
@@ -24,7 +24,7 @@ nav = [
 # variant = "classic"
 # custom_dir = "overrides"
 # favicon = "images/favicon.png"
-language = "en"
+language = "de"
 features = [
   "announce.dismiss",
   # "content.action.edit",
