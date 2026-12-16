@@ -1,0 +1,26 @@
+[project]
+name = "spielwiese"
+version = "0.1.0"
+description = "einfach mal was neues ausprobieren"
+readme = "README.md"
+authors = [
+    { name = "Stefan", email = "itbsStefan@wenns-um-email-geht.de" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "django==4.2.3",
+    "pillow>=13.0.0",
+    "pip>=26.3.1",
+]
+
+[project.scripts]
+spielwiese = "spielwiese:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "zensical>=0.1.6",
+]

@@ -1,0 +1,9 @@
+asgiref
+#backports.zoneinfo
+Django==4.2.3
+django-cors-headers
+django-environ
+djangorestframework
+pytz
+sqlparse
+typing_extensions

@@ -1,4 +1,53 @@
+zwar nicht mkdocs aber ein Versuch uv mit zensical zu verwenden
+als ein Generator für statische Websites, der auf die Erstellung 
+von Projektdokumentationen ausgerichtet ist.
 
+erfolgter projektstart mit uvx zensical new . 
+.
+├─ .github/workflows
+│          └─ docs.yml
+├─ docs/
+│  ├─ index.md
+│  └─ markdown.md
+├─ syncUVtest
+|  └─ static
+|     └─ *md.html  (lesbar als GitHubPage bzw. DjangoSeite)
+└─ zensical.toml
+
+bis auf dem Ordner syncUVtest haben die Projektordner eigene venv-Umgebungen
+zu uv gehören folgende Dateien
+.
+├─ .python-version
+├─ .gitignore
+├─ uv.lock
+├─ src/
+│  └─ spielwiese
+|     └─ __init__.py
+├─ syncUVtest
+|  ├─ README.md
+|  ├─ requirements.txt    ( für das Djangobackend )
+|  ├─ backend
+|  |  ├─ core               ... * quasi DjangoMain
+|  |  |  ├─ settings.py	
+|  |  |  └─ urls.py     
+|  |  └─ manage.py
+|  ├─ frontend             ( node.js oder Streamlit )
+|  └─ static
+|     ├─ index.html
+│     ├─ markdown
+|     |  └─ index.html
+|     └─ öfentlicheDateien ( lesbar als GitHubPage bzw. DjangoSeite )
+├─ pyproject.toml
+└─ LICENSE
+.git       -spielwieseDjangoMitStefan-  dieses geclonte Repository 
+.venv                      ( lokal erstellen mit uv Script )
+
+notiz-uvx-django           diese Datei
+
+Ordner fromTemplateDjango42 projektverzeichnis
+uvRestAPIdjangoDir und restAPIdjangoCpython sin in der README.md
+beschrieben
+###############################################
 export PYTHON_VERSION="3.15.3"
 uv python install "${PYTHON_VERSION}" --install-dir=/opt/python
 Installed Python 3.15.3 in 24.98s
