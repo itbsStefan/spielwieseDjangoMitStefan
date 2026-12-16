@@ -3,6 +3,8 @@ icon: lucide/rocket
 ---
 okay es kann los gehen ...
 
+__̴ı̴̴̡̡̡ ̡͌l̡̡̡ ̡͌l̡*̡̡ ̴̡ı̴̴̡ ̡̡͡|̲̲̲͡͡͡ ̲▫̲͡ ̲̲̲͡͡π̲̲͡͡ ̲̲͡▫̲̲͡͡ ̲|̡̡̡ ̡ ̴̡ı̴̡̡ ̡͌l̡̡̡̡.__|̲̲̲͡͡͡ ̲▫̲͡ ̲̲̲͡͡π̲̲͡͡ ̲̲͡▫̲̲͡͡ ̲|̡̡̡ ̡ ̴̡ı̴̡̡ ̡͌l̡ ̴̡ı̴̴̡ ̡l̡*̡̡ ̴̡ı̴̴̡ ̡̡͡|̲̲̲͡͡͡ ̲▫̲͡ ̲̲̲͡͡π̲̲͡͡ ̲̲͡▫̲̲͡͡ |___̴ı̴̴̡̡̡ ̡͌l̡̡̡ ̡͌l̡*̡̡ ̴̡ı̴̴̡ ̡̡͡|̲̲̲͡͡͡ ̲▫̲͡ ̲̲̲͡͡π̲̲͡͡ ̲̲͡▫̲̲͡͡ ̲|̡̡̡ ̡ ̴̡ı̴̡̡ ̡͌l̡̡̡̡.___
+
 # Get started
 
 For full documentation visit [zensical.org](https://zensical.org/docs/).
@@ -108,8 +110,11 @@ Hover it, to see a tooltip.
 - H~2~O
 - A^T^A
 - ++ctrl+alt+del++
+- █▬█ █ ▀█▀ 
 
-## Icons, Emojis
+## ()==[:::::::::::::> Icons, Emojis ( ๏ Y ๏ )
+
+
 
 > Go to [documentation](https://zensical.org/docs/authoring/icons-emojis/)
 
@@ -118,6 +123,8 @@ Hover it, to see a tooltip.
 * :tada: `:tada:`
 * :memo: `:memo:`
 * :eyes: `:eyes:`
+* ▓⚗_⚗▓ (♥_♥) (-(-_(-_-)_-)-) |\o/\o/|
+* ._.·(¯`·._.· Your Text ·._.·´¯)·._.
 
 ## Maths
 
@@ -173,3 +180,5 @@ $$
 [Hover me][example]
 
   [example]: https://example.com "I'm a tooltip!"
+  
+♫♪.ılılıll|̲̅̅●̲̅̅|̲̅̅=̲̅̅|̲̅̅●̲̅̅|llılılı.♫♪ █▬█ █▄█ █▬█ █▄█
