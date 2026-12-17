@@ -1,7 +1,7 @@
 ---
 icon:  lucide/braces
 title: Übersicht
-description: index beschreibung A Markdown file can include a description that is added to the HTML head meta tags of a page
+description: index beschreibung A Markdown file can include a description that is added to the index.html head meta tags of a page
 
 ---
 okay es kann los gehen ...
