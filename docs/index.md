@@ -2,8 +2,7 @@
 icon:  lucide/braces simple/markdown
 title: Lorem ipsum dolor sit amet
 description: A Markdown file can include a description that is added to the HTML head meta tags of a page:
----
-description: Nullam urna elit, malesuada eget finibus ut, ac tortor.
+
 ---
 okay es kann los gehen ...
 
