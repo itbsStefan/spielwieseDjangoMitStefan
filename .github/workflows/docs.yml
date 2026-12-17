@@ -13,8 +13,8 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-  runs-on: ubuntu-latest
-  steps:
+    runs-on: ubuntu-latest
+    steps:
     - run  echo "starting workflow docs.yml ..."
     - uses: actions/configure-pages@v6
     - uses: actions/checkout@v7
