@@ -1,3 +1,8 @@
+---
+icon: simple/markdown
+
+---
+
 ### Aufgabe 
 1. mit Python/Django, Node.js 
 2. eine Materialverwaltung  welche umgesetzt werden 
