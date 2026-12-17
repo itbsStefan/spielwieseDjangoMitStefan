@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       environment:
-        description: 'The environment to deploy to'
+        description: 'The export ENVIRONMENT to deploy to'
         required: true
         default: 'production'
 
@@ -14,7 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v6
 
       - name: Deploy
         run: echo "Deploying to ${{ github.event.inputs.environment }} environment"
+        run: export ENVIRONMENT=${{ github.event.inputs.environment }}
