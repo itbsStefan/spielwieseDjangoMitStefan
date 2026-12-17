@@ -204,3 +204,6 @@ Code block with annotation, stripped
 [Subscribe to our newsletter](#){ .md-button .md-button--primary }
   
 ♫♪.ılılıll|̲̅̅●̲̅̅|̲̅̅=̲̅̅|̲̅̅●̲̅̅|llılılı.♫♪ █▬█ █▄█ █▬█ █▄█
+
+- [markdown](markdown.html)
+- [todos](todo.html)
