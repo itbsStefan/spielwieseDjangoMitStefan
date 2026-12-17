@@ -1,4 +1,4 @@
-name: Basic Workflow Dispatch Example
+name: Choose Branch input ENVIRONMENT 
 
 on:
   workflow_dispatch:
@@ -16,7 +16,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v6
 
-      - name: ChooseBranchManuelstart
+      - name: Deploy
         steps:
           - run: echo "Choose the Branch and Deploying to ENVIRONMENT=${{ github.event.inputs.environment }} environment"
           - run: export ENVIRONMENT=${{ github.event.inputs.environment }}
