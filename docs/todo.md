@@ -1,5 +1,8 @@
 ---
-icon: simple/markdown
+
+icon: lucide/braces
+title: kleine Aufgabe
+description: todobeschreibung A Markdown file can include a description that is added to the HTML head meta tags of a page
 
 ---
 

@@ -12,10 +12,11 @@ repo_url = "https://github.com/itbsstefan/spielwieseDjangoMitStefan"
 # repo_name = "user/repo"
 edit_uri = "edit/main/docs/"
 
-nav = [
-  { "der Anfang und Überblick" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
-]
+#nav = [
+#  { "der Anfang und Überblick" = "index.md" },
+#  { "Markdown in 5min" = "markdown.md" },
+#  { "todo" = todo.md},
+#]
 
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
@@ -55,9 +56,11 @@ features = [
 ]
 
 # logo = "assets/logo.png"
+logo = "image.jpg"
 
-# [project.theme.icon]
-# logo = "lucide/smile"
+[project.theme.icon]
+#logo = "lucide/smile"
+logo = "image.jpg"
 
 # [project.theme.font]
 # text = "Inter"

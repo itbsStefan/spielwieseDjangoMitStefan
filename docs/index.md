@@ -1,7 +1,7 @@
 ---
-icon:  lucide/braces simple/markdown
-title: Lorem ipsum dolor sit amet
-description: A Markdown file can include a description that is added to the HTML head meta tags of a page
+icon:  lucide/braces
+title: Übersicht
+description: index beschreibung A Markdown file can include a description that is added to the HTML head meta tags of a page
 
 ---
 okay es kann los gehen ...
@@ -9,7 +9,8 @@ okay es kann los gehen ...
 __̴ı̴̴̡̡̡ ̡͌l̡̡̡ ̡͌l̡*̡̡ ̴̡ı̴̴̡ ̡̡͡|̲̲̲͡͡͡ ̲▫̲͡ ̲̲̲͡͡π̲̲͡͡ ̲̲͡▫̲̲͡͡ ̲|̡̡̡ ̡ ̴̡ı̴̡̡ ̡͌l̡̡̡̡.__|̲̲̲͡͡͡ ̲▫̲͡ ̲̲̲͡͡π̲̲͡͡ ̲̲͡▫̲̲͡͡ ̲|̡̡̡ ̡ ̴̡ı̴̡̡ ̡͌l̡ ̴̡ı̴̴̡ ̡l̡*̡̡ ̴̡ı̴̴̡ ̡̡͡|̲̲̲͡͡͡ ̲▫̲͡ ̲̲̲͡͡π̲̲͡͡ ̲̲͡▫̲̲͡͡ |___̴ı̴̴̡̡̡ ̡͌l̡̡̡ ̡͌l̡*̡̡ ̴̡ı̴̴̡ ̡̡͡|̲̲̲͡͡͡ ̲▫̲͡ ̲̲̲͡͡π̲̲͡͡ ̲̲͡▫̲̲͡͡ ̲|̡̡̡ ̡ ̴̡ı̴̡̡ ̡͌l̡̡̡̡.___
 
 ## Examples
-??? note
+
+???+ note
 
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et euismod
     nulla. Curabitur feugiat, tortor non consequat finibus, justo purus auctor
@@ -18,6 +19,7 @@ __̴ı̴̴̡̡̡ ̡͌l̡̡̡ ̡͌l̡*̡̡ ̴̡ı̴̴̡ ̡̡͡|̲̲̲͡͡͡ ̲▫
 Adding a + after the ??? token renders the block expanded:
 
 ### Admonitions
+
 > Go to [documentation](https://zensical.org/docs/authoring/admonitions/)
 !!! note
 
@@ -28,7 +30,8 @@ Adding a + after the ??? token renders the block expanded:
     This is a **warning** admonition. Be careful!
 
 ### Details
-> Go to [documentation](https://zensical.org/docs/authoring/admonitions/#collapsible-blocks)
+
+> Go to [documentation #collapsible-blocks](https://zensical.org/docs/authoring/admonitions/#collapsible-blocks)
 
 ??? info "Click to expand for more info"
 
@@ -36,7 +39,7 @@ Adding a + after the ??? token renders the block expanded:
     Great for FAQs or long explanations.
 
 ## Code Blocks
-> Go to [documentation](https://zensical.org/docs/authoring/code-blocks/)
+> Go to [documentation code-blocks](https://zensical.org/docs/authoring/code-blocks/)
 
 ''' python hl_lines="2" title="Code blocks"
 def greet(name):
@@ -46,15 +49,14 @@ def greet(name):
 greet("Python")
 '''
 
-1.  > Go to [documentation](https://zensical.org/docs/authoring/code-blocks/#code-annotations)
+1.  > Go to [documentation code-blocks/#code-annotations ](https://zensical.org/docs/authoring/code-blocks/#code-annotations)
 
     Code annotations allow to attach notes to lines of code.
 
 Code can also be highlighted inline: `#!python print("Hello, Python!")`.
 
 ## Content tabs
-
-> Go to [documentation](https://zensical.org/docs/authoring/content-tabs/)
+> Go to [documentation content-tabs](https://zensical.org/docs/authoring/content-tabs/)
 
 === "Python"
 
@@ -69,7 +71,6 @@ Code can also be highlighted inline: `#!python print("Hello, Python!")`.
     ```
 
 ## Diagrams
-
 > Go to [documentation](https://zensical.org/docs/authoring/diagrams/)
 
 ``` mermaid

@@ -1,5 +1,8 @@
 ---
-icon: simple/markdown
+
+icon:icon:  lucide/braces
+title: Markdown Syntax
+description: markdown Beschreibung A Markdown file can include a description that is added to the HTML head meta tags of a page
 
 ---
 
@@ -29,17 +32,24 @@ icon: simple/markdown
 ## Links and images
 
 ```
-[Link text](https://example.com)
-[Link with title](https://example.com "Hover title")
-![Alt text](image.jpg)
-![Image with title](image.jpg "Image title")
-[Hover me][example]
+
+[Seitenende]:[testde]
+
+[Ingeneurbüro]: ("https://ibwa.synology.me")
+[Link with title]: (https://example.com "Hover title")
+![Alt text]:(image.jpg)
+![Image with title]:(image.jpg "Image title")
+[Hover me]:[example]
+
 ```
-[Link text](https://example.com)
-[Link with title](https://example.com "Hover title")
-![Alt text](image.jpg)
-![Image with title](image.jpg "Image title")
-[Hover me][example]
+
+[Seitenende]:[testde]
+
+[Ingeneurbüro]: ("https://ibwa.synology.me")
+[Link with title]: (https://example.com "Hover title")
+![Alt text]:(image.jpg)
+![Image with title]:(image.jpg "Image title")
+[Hover me]:[example]
 
 
 ## Lists
@@ -117,11 +127,10 @@ to create a line break.
 
 Or use a blank line for a new paragraph.
 ```
-
-
 You can customize a diagra
 
 ``` mermaid
+
 ---
 config:
   theme: base
@@ -131,6 +140,7 @@ config:
     pie3: "#d81b60"
   pie:
     legendPosition: bottom
+    
 ---
 pie showData
   "Reference" : 50
@@ -150,3 +160,6 @@ Image with caption
 </figure>
 
 ![Image title](https://dummyimage.com/600x400/){ loading=lazy }
+
+
+[testde]: https://ibwa.synology.me
