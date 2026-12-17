@@ -28,5 +28,4 @@ jobs:
           path: syncUVtest/static
       - run  echo "ending workflow docs.yml ..."
       - uses: actions/deploy-pages@v5
-      id: deployment
-
+        id: deployment
