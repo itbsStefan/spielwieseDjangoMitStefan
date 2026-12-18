@@ -17,6 +17,8 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Deploy
-        steps:
-          - run: echo "Choose the Branch and Deploying to ENVIRONMENT=${{ github.event.inputs.environment }} environment"
-          - run: export ENVIRONMENT=${{ github.event.inputs.environment }}
+        env:
+          FIRST_NAME: Mona
+          LAST_NAME: Octocat
+          ENVIRONMENT: ${{ github.event.inputs.environment }}
+        run: echo "Choose the Branch and Deploying to ENVIRONMENT=${{ github.event.inputs.environment }} environment"
