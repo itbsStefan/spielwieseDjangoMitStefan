@@ -1,0 +1,34 @@
+POST http://127.0.0.1:8000/signup 
+Content-Type: application/json
+
+{ "username": "setf6", "password": "yxASqw12", "email": "adam@mail.com" }
+
+###
+
+POST http://127.0.0.1:8000/login 
+Content-Type: application/json
+
+{ "username": "stef6", "password": "yxASqw12" }
+
+###
+
+POST http://127.0.0.1:8000/login 
+Content-Type: application/json
+
+{ "username": "admin", "password": "admin" }
+
+###
+
+
+POST http://127.0.0.1:8000/admin/login/?next=/admin/
+Content-Type: application/json
+
+{ "username": "admin", "password": "admin" }
+
+###
+
+# den Token von der Shell aus ein loginrequest hier her kopiert
+
+GET http://127.0.0.1:8000/test_token 
+Content-Type: application/json
+Authorization: token At37C8Al0mkjcnpKJoZfk2SV2xj3eWFieqZqzyIP6WpCTnoWnSQLlAXgYQAPhc1O

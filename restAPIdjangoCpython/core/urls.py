@@ -17,34 +17,15 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path,include
 from django.conf import settings
-
-from rest_framework.decorators import api_view
-from rest_framework.response import Response
-@api_view(["GET"])
-def index(request):
-    return Response(data={
-        "message " : "Hallo Welt!",
-        "django 6" : "REST API Framework",
-        "homepage" : "index",
-        "ToDo-URL" : "http://127.0.0.1:8000/todos/",
-        "todo-JSON": "/todos/?format=json",
-        "API"      : '''todo AnwendungsProgrammierInterface
-Dieses ist die REST API erstellt zum lernen der Grundlagen von Django's REST-Framework.
-
-ROUTES TO IMPLEMENT
-METHOD  ROUTE       FUNCTIONALITY
-GET     /todos/     Läd alle todos als Liste JSON
-POST    /todos/     erstellt ein neuen todo todo-Datensatz 
-GET     /todo/{id}  liest ein todo Datensatz mit der id
-PUT     /todo/{id}/ Aktuallisiert ein todo Datensatz
-PATCH   /todo/{id}/ Aktuallisiert Teil eines todo Datensatzes
-DELETE  /todo/{id}/ Löscht ein todo Eintrag
-''',
-    })
-
+from django.urls import re_path
+from . import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', index),
-    path('',include('todos.urls')),
+    #path('', views.index),
+    #path('',include('todos.urls')),
+
+    re_path('signup', views.signup),
+    re_path('login', views.login),
+    re_path('test_token', views.test_token),
 ]

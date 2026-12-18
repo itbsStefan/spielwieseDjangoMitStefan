@@ -2,3 +2,5 @@
 .venv
 -spielwieseDjangoMitStefan-
 tmp*
+**/__pycache__
+
