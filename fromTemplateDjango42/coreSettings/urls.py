@@ -70,7 +70,6 @@ urlpatterns = [
     path('hallo', begruessung, name='hallo-seite'),
     path('zeit',current_datetime),
 
-    
     # Admin Interface
     path('admin/', admin.site.urls),
 
@@ -82,5 +81,8 @@ urlpatterns = [
 
     # django-simple-captcha
     path('captcha/', include('captcha.urls')),
+## benötigt  SIMPLE_JWT aus ../baseAPIwebToken/backend/backend/settings.py  
+## und 'rest_framework_simplejwt.authentication.JWTAuthentication',
+#    path('api/', include('base.api.urls')),
 
 ]  + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
