@@ -12,7 +12,7 @@ def index(request):
     """
     return render(request, 'hauptanwendung/index.html', {
         'title': 'Anwendung CoreSettings',
-        'newva': 'Text der Indexview',
+        'newva': 'Text der Indexview <a href="http://127.0.0.1:8000/td">ToDo API</a>',
     })
 
 def view2(request):

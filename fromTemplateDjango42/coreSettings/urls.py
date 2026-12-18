@@ -18,10 +18,14 @@ from django.conf import settings
 from django.conf.urls.static import static
 from django.contrib import admin
 from django.urls import path, include
+from .views import index, view2, view3, begruessung, current_datetime
+#from . import views
 
-#from .views import index
-#from .views import index, view2, current_datetime
-from .views import *
+"""
+code zum ordner todos verschoben
+
+#from .views import todoapi, index, view2, current_datetime
+from . import views
 
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
@@ -30,7 +34,7 @@ def todoapi(request):
     return Response(data={
         "altindex" : "http://127.0.0.1:8000/hauptanwendung/index.html",
         "message " : "Hallo Welt!",
-        "django 6" : "REST API Framework",
+        "django5.2 " : "REST API Framework",
         "homepage" : "index",
         "ToDo-URL" : "http://127.0.0.1:8000/todos/",
         "todo-JSON": "/todos/?format=json",
@@ -47,14 +51,15 @@ PATCH   /todo/{id}/ Aktuallisiert Teil eines todo Datensatzes
 DELETE  /todo/{id}/ Löscht ein todo Eintrag
 ''',
     })
+"""
 
 
 urlpatterns = [
 
     # Hauptansicht
-    #path('', index, name='index'),
+    path('', index, name='index'),
 
-    path('', todoapi),
+    #path('', todoapi),
     path('',include('todos.urls')),
 
     path('hauptanwendung/index.html', index, name='index'),
