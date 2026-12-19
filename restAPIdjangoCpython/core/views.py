@@ -13,9 +13,20 @@ from .serializers import UserSerializer
 
 #from rest_framework.decorators import api_view
 #from rest_framework.response import Response
+@api_view(["QUERY"])
+def index(request):
+	"""The QUERY method initiates a server-side query. It requests that the target resource process the request content in a safe and idempotent manner, returning the result in the response. It is similar to GET, but allows request content with defined semantics."""
+	return Response(data={"nix zu melden hier"})	
+@api_view(["HEAD"])
+def index(request):
+	"""URL ohne Anhang Es ist die HEAD Indexfunktion der Einstiegsseite """
+	#return Response( data = {"nix zu melden hier"})	
+	return Response(status=status.HTTP_200_OK, data={"nix zu melden hier"})
+
 @api_view(["GET"])
 def index(request):
-    return Response(data={
+	"""URL ohne Anhang ist die Indexfunktion Dieses ist der GET Aufruf der Einstiegsseite """
+	return Response(data={
         "message " : "Hallo Welt!",
         "django 6" : "REST API Framework",
         "homepage" : "index",
@@ -60,16 +71,23 @@ def signup(request):
 
 @api_view(['POST'])
 def login(request):
-#	return Response({})
-    #print("login", flush=True)
-    user = get_object_or_404(User, username=request.data['username'])
-    if not user.check_password(request.data['password']):
-        return Response("missing user", status=status.HTTP_404_NOT_FOUND)
-    #return Response({"passwort": "OKAY", "requestdata": request.data})
-    token, created = Token.objects.get_or_create(user=user)
-    #print(token, flush=True)
-    serializer = UserSerializer(user)
-    return Response({'token': token.key, 'user': serializer.data})
+	"""
+	restapiframwork Zeigt ein LoginForm  zum Anmelden als Benutzer
+	Ist dieser mit  richtigen Passwort in DB 
+	Gibt es ein neuen gültigen Token 
+	POST {"username":"benutzer","password":"Password1234"} 
+	"""
+	#	return Response({})
+	#print("login", flush=True)
+	user = get_object_or_404(User, username=request.data['username'])
+	if not user.check_password(request.data['password']):
+		return Response("missing user", status=status.HTTP_404_NOT_FOUND)
+	#return Response({"passwort": "OKAY", "requestdata": request.data})
+	token, created = Token.objects.get_or_create(user=user)
+	#print(created, flush=True) # warscheinlich True wenn kürzlich angemeldet
+	#print(token, flush=True)
+	serializer = UserSerializer(user)
+	return Response({'token': token.key, 'user': serializer.data})
 
 @api_view(['GET'])
 @authentication_classes([SessionAuthentication, TokenAuthentication])

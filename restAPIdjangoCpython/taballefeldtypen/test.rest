@@ -1,0 +1,99 @@
+"""
+aus url.py
+urlpatterns     KLASSE in views.py   name 
+'tftliste/'     Taballefeldtypen  'tft-liste')
+'tft/<int:id>/' Tabftdatensatz    'tft-datensatz'
+
+"""
+### get all
+GET http://127.0.0.1:8000/tftliste 
+Content-Type: application/json
+
+{}
+### get all
+GET http://127.0.0.1:8000/tftliste 
+Content-Type: application/json
+
+### create with id
+POST http://127.0.0.1:8000/tftliste
+Content-Type: application/json
+
+{ "id": "100", "text16": "Pass1234!" }
+
+### create new without id
+POST http://127.0.0.1:8000/tftliste
+Content-Type: application/json
+
+{"text16": "neuer Text"}
+
+### multipart create new without id
+POST http://127.0.0.1:8000/tftliste
+Content-Type: multipart/form-data
+
+{"text16": "neuer Text"}
+
+### finde den TOKEN und sende ihn per URL
+GET http://127.0.0.1:8000/test_token 
+Content-Type: application/json
+Authorization: token xxx
+
+###"""Get a Datensatz by id """ def get(self,request:HttpRequest,id):
+GET http://127.0.0.1:8000/tft/100
+Content-Type: application/json
+
+###"""Update a Datensatz by id""" def put(self,request:HttpRequest,id):
+PUT http://127.0.0.1:8000/tft/100 
+Content-Type: application/json
+
+{"id": 100, "text16": "TestRequest update 100"}
+
+###"""Delete a table-item by id""" def delete(self,request:HttpRequest,id):
+DELETE http://127.0.0.1:8000/tft/100 
+Content-Type: application/json
+
+{"id": 100}
+
+###"""Update a Datensatz by id""" def patch(self,request:HttpRequest,id):
+PATCH http://127.0.0.1:8000/tft/100 
+Content-Type: application/json
+
+{"id": 100}
+
+###
+HEAD http://127.0.0.1:8000/tft/100
+Content-Type: application/json
+
+
+<!--/*
+Vary: Accept, Cookie
+Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
+
+"name": "Taballefeldtypen",
+    "description": "",
+    "renders": [
+        "application/json",
+        "text/html"
+    ],
+    "parses": [
+        "application/json",
+        "application/x-www-form-urlencoded",
+        "multipart/form-data"
+    ],
+    "actions": {
+        "POST": {
+            "id": {
+                "type": "integer",
+                "required": false,
+                "read_only": true,
+                "label": "ID"
+            },
+            "text16": {
+                "type": "string",
+                "required": true,
+                "read_only": false,
+                "label": "16ZeichenText",
+                "max_length": 16
+            }
+        }
+    }
+-->

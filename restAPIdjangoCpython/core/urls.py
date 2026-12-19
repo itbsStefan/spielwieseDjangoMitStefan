@@ -22,10 +22,13 @@ from . import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    #path('', views.index),
-    #path('',include('todos.urls')),
 
-    re_path('signup', views.signup),
-    re_path('login', views.login),
-    re_path('test_token', views.test_token),
+    path('', views.index),    
+    path('',include('todos.urls')),
+    path('',include('taballefeldtypen.urls')),
+    
+    ## für die REST LOGIN
+    #re_path('signup', views.signup),
+    #re_path('login', views.login),
+    #re_path('test_token', views.test_token),
 ]

@@ -38,9 +38,12 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 # local apps
     'todos.apps.TodosConfig',
+    'taballefeldtypen.apps.TabftConfig',
 
 # third party apps
     'rest_framework',
+    #'rest_framework.authtoken',
+    
 ]
 
 MIDDLEWARE = [
@@ -79,7 +82,7 @@ WSGI_APPLICATION = 'core.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'NAME': BASE_DIR / 'dbCpy.sqlite3',
     }
 }
 
