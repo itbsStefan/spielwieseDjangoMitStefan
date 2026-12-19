@@ -74,7 +74,7 @@ mkdir xxx
 cd xxx
 uv venv envDir
 source envDir/bin/activate
-uv pip install djangorestframework
+uv pip install djangorestframework or uv pip install djangorestframework
 uv pip freeze > requirements.txt
 code .
 
@@ -99,17 +99,19 @@ uv python manage.py runserver 1234
 uvx --from django django-admin startproject cfgSiteDjango meinprojektordnername .
 ohne vorher überhaupt eine Umgebung anzulegen
 
-uv run django-admin startproject cfgSiteDjango projektDjango
-cd meinprojekmyordnername
-
-mkdir backendDjangoProjekt
-django-admin startproject --template  /opt/python/template4.2Djangostartp/bootstrap_template coreSettings .
 
 git clone https://github.com/django/django.git
 python -m pip install -e django/
 
 uv add ../djangoLocal
 python -m pip install -e ../djangoLocal/
+
+uv run django-admin startproject cfgSiteDjango projektDjango
+cd projektDjango
+
+mkdir backendDjangoProjekt
+django-admin startproject --template  /opt/python/template4.2Djangostartp/bootstrap_template coreSettings .
+
 
 uv sync --reinstall # erstellt neues .venv nach rm -rf .venv
 uv run python manage.py check
@@ -129,10 +131,6 @@ edit cfgSiteDjango/urls.py     path("polls/", include("polls.urls")),
 
 
 
-
-
-
-
 edit polls/models.py
 python manage.py makemigrations polls
 
@@ -141,6 +139,8 @@ uv run python manage.py migrate
 
 uv run python manage.py shell
 >>> Question.objects.all()
+
+
 ----------------------------------------------------------
 ###################################################
 das Template in neueren Projekten verwenden benötigt ein
